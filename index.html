@@ -4,348 +4,583 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Образовательный проект о здоровых привычках и их влиянии на здоровье человека.">
+  <meta name="description" content="Образовательный проект о влиянии повседневных привычек на здоровье человека. Узнай больше о сне, питании, активности и заботе о себе.">
   <meta name="theme-color" content="#fafbf8">
 
-  <title>Здоровые привычки — забота о себе каждый день</title>
+  <title>Здоровые привычки — начни с малого</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
+
   <script src="script.js" defer></script>
 </head>
 
 <body>
 
+  <!-- ШАПКА САЙТА -->
+
   <header class="header">
-    <a class="logo" href="#home" aria-label="Здоровые привычки — главная">
-      <span class="logo-icon">✳</span>
-      <span>Здоровые привычки</span>
-    </a>
+    <div class="container header-inner">
 
-    <nav class="navigation" aria-label="Основная навигация">
-      <a href="#habits">Привычки</a>
-      <a href="#benefits">Польза</a>
-      <a href="#test">Тест</a>
-      <a href="#about">О проекте</a>
-    </nav>
+      <a href="index.html" class="logo">
+        <span class="logo-icon">✳</span>
+        <span>Здоровые привычки</span>
+      </a>
 
-    <a class="header-button" href="#test">
-      Проверить себя <span>↗</span>
-    </a>
+      <nav class="navigation">
+        <a href="#about">О проекте</a>
+        <a href="#habits">Привычки</a>
+        <a href="#research">Исследование</a>
+        <a href="quiz.html">Тест</a>
+        <a href="tracker.html">Трекер</a>
+      </nav>
+
+      <a href="quiz.html" class="header-button">
+        Пройти тест →
+      </a>
+
+    </div>
   </header>
+
 
   <main>
 
-    <!-- Главный экран -->
-    <section class="hero" id="home">
-      <div class="hero-content">
+    <!-- ГЛАВНЫЙ ЭКРАН -->
 
-        <div class="eyebrow">
-          <span class="status-dot"></span>
-          НАЧНИ С МАЛЕНЬКИХ ШАГОВ
-        </div>
+    <section class="hero">
+      <div class="container hero-grid">
 
-        <h1>
-          Здоровье начинается<br>
-          с <span>привычек.</span>
-        </h1>
+        <div class="hero-content reveal">
 
-        <p class="hero-description">
-          Небольшие ежедневные действия способны многое изменить.
-          Узнай, как сон, питание, движение и режим дня влияют на твоё самочувствие.
-        </p>
-
-        <div class="hero-actions">
-          <a href="#habits" class="primary-button">
-            Изучить привычки <span>→</span>
-          </a>
-
-          <a href="#about" class="text-button">О проекте</a>
-        </div>
-
-        <div class="hero-note">
-          <span class="note-icon">✓</span>
-          Простые рекомендации для повседневной жизни
-        </div>
-
-      </div>
-
-      <div class="hero-visual">
-        <div class="visual-card">
-
-          <div class="visual-top">
-            <span>ТВОЙ БАЛАНС</span>
-            <span class="sun-icon">☀</span>
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            ПРОЕКТ О ЗДОРОВОМ ОБРАЗЕ ЖИЗНИ
           </div>
 
-          <div class="circle-art">
-            <div class="circle-inner">
-              <span class="leaf">✳</span>
-              <strong>100%</strong>
-              <small>Заботы о себе</small>
+          <h1>
+            Здоровье начинается
+            <span>с повседневных привычек.</span>
+          </h1>
+
+          <p>
+            Сон, питание, движение и забота о себе.
+            Узнай, как небольшие ежедневные действия
+            связаны с самочувствием и качеством жизни.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#habits" class="button button-primary">
+              Изучить привычки →
+            </a>
+
+            <a href="quiz.html" class="button button-secondary">
+              Пройти тест
+            </a>
+          </div>
+
+          <div class="hero-note">
+            <span>🌱</span>
+            Начни с малого — постепенно меняй свою жизнь к лучшему.
+          </div>
+
+        </div>
+
+        <div class="hero-visual reveal">
+
+          <div class="hero-card-main">
+            <div class="hero-card-top">
+              <span>ТВОЙ ДЕНЬ</span>
+              <span class="hero-card-symbol">✳</span>
+            </div>
+
+            <div class="hero-illustration">🌿</div>
+
+            <h3>Забота о себе</h3>
+
+            <p>
+              Каждый маленький шаг имеет значение.
+            </p>
+
+            <div class="hero-card-bottom">
+              <span>Питание</span>
+              <span>Сон</span>
+              <span>Активность</span>
             </div>
           </div>
 
-          <div class="visual-caption">
-            <span class="caption-dot"></span>
-            Каждый день — новая возможность
+          <div class="floating-card floating-card-top">
+            <span>💧</span>
+            <div>
+              <strong>Вода</strong>
+              <small>Важна каждый день</small>
+            </div>
+          </div>
+
+          <div class="floating-card floating-card-bottom">
+            <span>🌙</span>
+            <div>
+              <strong>Полноценный сон</strong>
+              <small>Время восстановиться</small>
+            </div>
           </div>
 
         </div>
 
-        <div class="floating-tag tag-one">
-          🥑 Сбалансированное питание
-        </div>
-
-        <div class="floating-tag tag-two">
-          🌙 Полноценный сон
-        </div>
       </div>
     </section>
 
-    <!-- Введение -->
-    <section class="intro-section" id="benefits">
 
-      <div class="section-label">01 / ПОЧЕМУ ЭТО ВАЖНО</div>
+    <!-- О ПРОЕКТЕ -->
 
-      <div class="intro-grid">
-        <h2>
-          Забота о себе —<br>
-          это не сложно.
-        </h2>
+    <section class="about-section section" id="about">
+      <div class="container">
 
-        <p>
-          Здоровый образ жизни складывается из повседневных решений.
-          Регулярное питание, достаточный сон и физическая активность
-          помогают поддерживать хорошее самочувствие и работоспособность.
-        </p>
-      </div>
-
-    </section>
-
-    <!-- Основные привычки -->
-    <section class="habits-section" id="habits">
-
-      <div class="section-heading">
-        <div>
-          <div class="section-label">02 / ОСНОВНЫЕ ПРИВЫЧКИ</div>
+        <div class="section-heading reveal">
+          <div class="section-label">О ПРОЕКТЕ</div>
 
           <h2>
-            Из чего складывается<br>
-            здоровый образ жизни?
+            Почему привычки
+            <span>имеют значение?</span>
           </h2>
+
+          <p>
+            Здоровье зависит не только от медицинской помощи,
+            но и от множества повседневных факторов.
+            То, как мы спим, питаемся и проводим свободное время,
+            может быть связано с нашим самочувствием.
+          </p>
         </div>
 
-        <p>
-          Четыре направления, которым стоит уделять внимание каждый день.
-        </p>
-      </div>
+        <div class="about-grid">
 
-      <div class="habit-grid">
+          <article class="about-card reveal">
+            <div class="about-card-icon">🧠</div>
+            <h3>Самочувствие</h3>
+            <p>
+              Повседневные привычки могут влиять на уровень энергии,
+              настроение и способность концентрироваться.
+            </p>
+          </article>
 
-        <article class="habit-card nutrition">
-          <div class="habit-icon">🥗</div>
-          <span class="card-number">01</span>
+          <article class="about-card reveal">
+            <div class="about-card-icon">❤️</div>
+            <h3>Здоровье</h3>
+            <p>
+              Сбалансированное питание, физическая активность
+              и отдых помогают поддерживать здоровье.
+            </p>
+          </article>
 
-          <h3>Правильное питание</h3>
+          <article class="about-card reveal">
+            <div class="about-card-icon">🌱</div>
+            <h3>Профилактика</h3>
+            <p>
+              Формирование полезных привычек помогает
+              заботиться о себе в долгосрочной перспективе.
+            </p>
+          </article>
 
-          <p>
-            Разнообразный рацион помогает организму получать необходимые
-            питательные вещества и энергию.
-          </p>
-
-          <a href="#nutrition">Подробнее <span>↗</span></a>
-        </article>
-
-        <article class="habit-card sleep">
-          <div class="habit-icon">🌙</div>
-          <span class="card-number">02</span>
-
-          <h3>Полноценный сон</h3>
-
-          <p>
-            Сон необходим для восстановления организма, памяти,
-            внимания и эмоционального состояния.
-          </p>
-
-          <a href="#sleep">Подробнее <span>↗</span></a>
-        </article>
-
-        <article class="habit-card activity">
-          <div class="habit-icon">🏃</div>
-          <span class="card-number">03</span>
-
-          <h3>Физическая активность</h3>
-
-          <p>
-            Движение поддерживает работу сердца, мышц
-            и помогает сохранять бодрость.
-          </p>
-
-          <a href="#activity">Подробнее <span>↗</span></a>
-        </article>
-
-        <article class="habit-card water">
-          <div class="habit-icon">💧</div>
-          <span class="card-number">04</span>
-
-          <h3>Водный баланс</h3>
-
-          <p>
-            Вода участвует во многих процессах организма.
-            Важно регулярно восполнять её потери.
-          </p>
-
-          <a href="#water">Подробнее <span>↗</span></a>
-        </article>
+        </div>
 
       </div>
     </section>
 
-    <!-- Подробная информация -->
-    <section class="details-section">
 
-      <article class="detail-row" id="nutrition">
-        <div class="detail-symbol">🥑</div>
+    <!-- ПРИВЫЧКИ -->
 
-        <div>
-          <span class="section-label">ПИТАНИЕ</span>
-          <h2>Еда — источник энергии</h2>
+    <section class="habits-section section" id="habits">
+      <div class="container">
 
-          <p>
-            Старайся питаться разнообразно, включать в рацион овощи,
-            фрукты, крупы и другие продукты. Регулярное питание помогает
-            поддерживать энергию в течение дня.
-          </p>
-        </div>
-      </article>
+        <div class="section-heading reveal">
+          <div class="section-label">ОСНОВНЫЕ ПРИВЫЧКИ</div>
 
-      <article class="detail-row" id="sleep">
-        <div class="detail-symbol">🌙</div>
-
-        <div>
-          <span class="section-label">СОН</span>
-          <h2>Время восстановиться</h2>
+          <h2>
+            Четыре направления
+            <span>заботы о себе.</span>
+          </h2>
 
           <p>
-            Подросткам обычно рекомендуется спать 8–10 часов в сутки.
-            Регулярное время отхода ко сну помогает организму поддерживать
-            стабильный режим.
+            Разберём повседневные действия,
+            которые составляют основу здорового образа жизни.
           </p>
         </div>
-      </article>
 
-      <article class="detail-row" id="activity">
-        <div class="detail-symbol">🏃</div>
 
-        <div>
-          <span class="section-label">АКТИВНОСТЬ</span>
-          <h2>Больше движения</h2>
+        <div class="habits-grid">
 
-          <p>
-            Прогулки, танцы, велосипед и спортивные занятия —
-            разные способы добавить движение в повседневную жизнь.
-          </p>
+          <article class="habit-card reveal">
+            <div class="habit-image habit-image-nutrition">
+              <span>🥗</span>
+              <small>01</small>
+            </div>
+
+            <div class="habit-card-content">
+              <div class="habit-tag">ПИТАНИЕ</div>
+
+              <h3>Разнообразный рацион</h3>
+
+              <p>
+                Регулярное питание и разнообразие продуктов
+                помогают организму получать необходимые питательные вещества.
+              </p>
+
+              <a href="#nutrition" class="text-link">
+                Подробнее →
+              </a>
+            </div>
+          </article>
+
+
+          <article class="habit-card reveal">
+            <div class="habit-image habit-image-sleep">
+              <span>🌙</span>
+              <small>02</small>
+            </div>
+
+            <div class="habit-card-content">
+              <div class="habit-tag">СОН</div>
+
+              <h3>Полноценный отдых</h3>
+
+              <p>
+                Достаточный сон важен для восстановления,
+                памяти, внимания и эмоционального состояния.
+              </p>
+
+              <a href="#sleep" class="text-link">
+                Подробнее →
+              </a>
+            </div>
+          </article>
+
+
+          <article class="habit-card reveal">
+            <div class="habit-image habit-image-activity">
+              <span>🏃</span>
+              <small>03</small>
+            </div>
+
+            <div class="habit-card-content">
+              <div class="habit-tag">АКТИВНОСТЬ</div>
+
+              <h3>Больше движения</h3>
+
+              <p>
+                Прогулки, спорт и обычная повседневная активность
+                помогают поддерживать физическую форму.
+              </p>
+
+              <a href="#activity" class="text-link">
+                Подробнее →
+              </a>
+            </div>
+          </article>
+
+
+          <article class="habit-card reveal">
+            <div class="habit-image habit-image-water">
+              <span>💧</span>
+              <small>04</small>
+            </div>
+
+            <div class="habit-card-content">
+              <div class="habit-tag">ВОДА</div>
+
+              <h3>Водный баланс</h3>
+
+              <p>
+                Вода необходима для нормального функционирования
+                организма и поддержания обменных процессов.
+              </p>
+
+              <a href="#water" class="text-link">
+                Подробнее →
+              </a>
+            </div>
+          </article>
+
         </div>
-      </article>
 
-      <article class="detail-row" id="water">
-        <div class="detail-symbol">💧</div>
-
-        <div>
-          <span class="section-label">ВОДА</span>
-          <h2>Не забывай пить воду</h2>
-
-          <p>
-            Потребность в жидкости зависит от возраста, активности,
-            питания и температуры окружающей среды. Прислушивайся к жажде
-            и учитывай особенности своего организма.
-          </p>
-        </div>
-      </article>
-
+      </div>
     </section>
 
-    <!-- Тест -->
-    <section class="test-section" id="test">
 
-      <div class="test-content">
-        <div class="section-label">03 / ВРЕМЯ ПРОВЕРИТЬ СЕБЯ</div>
+    <!-- ПОДРОБНО О ПРИВЫЧКАХ -->
+
+    <section class="details-section section" id="nutrition">
+      <div class="container">
+
+        <div class="detail-block reveal">
+          <div class="detail-icon">🥗</div>
+
+          <div class="detail-content">
+            <div class="section-label">01 / ПИТАНИЕ</div>
+
+            <h2>Питание — основа энергии</h2>
+
+            <p>
+              Питание обеспечивает организм энергией и необходимыми
+              веществами. Важно стремиться к разнообразному рациону,
+              включающему овощи, фрукты, злаки, белковые продукты
+              и другие группы пищи.
+            </p>
+
+            <ul>
+              <li>Включать овощи и фрукты в ежедневный рацион.</li>
+              <li>Стараться питаться разнообразно.</li>
+              <li>Не злоупотреблять продуктами с большим количеством сахара.</li>
+            </ul>
+          </div>
+        </div>
+
+
+        <div class="detail-block detail-reverse reveal" id="sleep">
+          <div class="detail-icon">🌙</div>
+
+          <div class="detail-content">
+            <div class="section-label">02 / СОН</div>
+
+            <h2>Сон помогает восстановиться</h2>
+
+            <p>
+              Во время сна организм восстанавливается.
+              Недостаток отдыха может быть связан с усталостью,
+              снижением внимания и трудностями с концентрацией.
+            </p>
+
+            <ul>
+              <li>Стараться ложиться спать примерно в одно время.</li>
+              <li>Создавать спокойную обстановку перед сном.</li>
+              <li>Подросткам обычно рекомендуется спать 8–10 часов.</li>
+            </ul>
+          </div>
+        </div>
+
+
+        <div class="detail-block reveal" id="activity">
+          <div class="detail-icon">🏃</div>
+
+          <div class="detail-content">
+            <div class="section-label">03 / ФИЗИЧЕСКАЯ АКТИВНОСТЬ</div>
+
+            <h2>Движение — часть здоровой жизни</h2>
+
+            <p>
+              Физическая активность помогает поддерживать работу
+              сердечно-сосудистой системы, мышц и опорно-двигательного
+              аппарата. Это могут быть не только тренировки,
+              но и прогулки, танцы, игры и активные занятия.
+            </p>
+
+            <ul>
+              <li>Чаще выбирать прогулки на свежем воздухе.</li>
+              <li>Делать перерывы при длительном сидении.</li>
+              <li>Подбирать физическую активность по своим возможностям.</li>
+            </ul>
+          </div>
+        </div>
+
+
+        <div class="detail-block detail-reverse reveal" id="water">
+          <div class="detail-icon">💧</div>
+
+          <div class="detail-content">
+            <div class="section-label">04 / ВОДА</div>
+
+            <h2>Не забывай о водном балансе</h2>
+
+            <p>
+              Вода участвует во многих процессах организма.
+              Потребность в жидкости зависит от возраста,
+              активности, температуры окружающей среды
+              и индивидуальных особенностей.
+            </p>
+
+            <ul>
+              <li>Держать воду под рукой.</li>
+              <li>Пить в течение дня, ориентируясь на жажду.</li>
+              <li>Учитывать дополнительную потребность в жидкости при активности и жаре.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ТЕСТ И ТРЕКЕР -->
+
+    <section class="tools-section section">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <div class="section-label">ИНТЕРАКТИВНЫЕ ИНСТРУМЕНТЫ</div>
+
+          <h2>
+            Примени знания
+            <span>на практике.</span>
+          </h2>
+
+          <p>
+            Проверь свои привычки и попробуй отслеживать
+            ежедневные достижения.
+          </p>
+        </div>
+
+
+        <div class="tools-grid">
+
+          <article class="tool-card quiz-tool reveal">
+            <div class="tool-icon">🧩</div>
+
+            <div class="tool-label">ТЕСТ</div>
+
+            <h3>Насколько твои привычки полезны?</h3>
+
+            <p>
+              Ответь на вопросы о питании, сне,
+              физической активности и режиме дня.
+              Получи результат и рекомендации.
+            </p>
+
+            <a href="quiz.html" class="button button-primary">
+              Пройти тест →
+            </a>
+          </article>
+
+
+          <article class="tool-card tracker-tool reveal">
+            <div class="tool-icon">📊</div>
+
+            <div class="tool-label">ТРЕКЕР</div>
+
+            <h3>Следи за своими достижениями</h3>
+
+            <p>
+              Отмечай полезные действия каждый день,
+              наблюдай за прогрессом и постепенно
+              формируй новые привычки.
+            </p>
+
+            <a href="tracker.html" class="button button-primary">
+              Открыть трекер →
+            </a>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ИССЛЕДОВАНИЕ -->
+
+    <section class="research-section section" id="research">
+      <div class="container">
+
+        <div class="research-card reveal">
+
+          <div class="research-content">
+            <div class="section-label">ПРАКТИЧЕСКАЯ ЧАСТЬ ПРОЕКТА</div>
+
+            <h2>
+              А что думают
+              <span>другие люди?</span>
+            </h2>
+
+            <p>
+              В рамках проекта проводится опрос о повседневных
+              привычках, режиме дня и самочувствии.
+              Полученные ответы будут проанализированы,
+              а результаты представлены в виде диаграмм.
+            </p>
+
+            <a
+              href="https://forms.gle/px7nMPcy826XTCL36"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="button button-primary"
+            >
+              Пройти опрос →
+            </a>
+          </div>
+
+          <div class="research-visual">
+            <div class="research-emoji">📈</div>
+            <div class="research-visual-caption">
+              <strong>Исследуем привычки</strong>
+              <span>Анализируем ответы и наблюдаем закономерности</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="research-note reveal">
+          <span>ℹ️</span>
+          <p>
+            Результаты исследования будут добавлены после завершения
+            сбора ответов. Опрос является учебным и не предназначен
+            для постановки медицинских диагнозов.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ЗАКЛЮЧИТЕЛЬНЫЙ БЛОК -->
+
+    <section class="final-section">
+      <div class="container final-content reveal">
+
+        <div class="final-symbol">✳</div>
 
         <h2>
-          А какие привычки<br>
-          есть у тебя?
+          Забота о здоровье
+          <span>начинается сегодня.</span>
         </h2>
 
         <p>
-          Пройди небольшой тест и подумай, какие повседневные
-          действия ты хотел(а) бы улучшить.
+          Не нужно менять всё сразу.
+          Начни с одного небольшого шага и постепенно
+          создавай образ жизни, в котором тебе хорошо.
         </p>
 
-        <a href="quiz.html" class="primary-button">
-          Пройти тест <span>→</span>
-        </a>
-      </div>
-
-      <div class="test-illustration" aria-hidden="true">🌱</div>
-
-    </section>
-
-    <!-- О проекте -->
-    <section class="about-section" id="about">
-
-      <div class="section-label">04 / ОБ ИССЛЕДОВАНИИ</div>
-
-      <h2>
-        Здоровье складывается<br>
-        из ежедневных решений.
-      </h2>
-
-      <p>
-        Этот сайт создан в рамках индивидуального проекта по биологии
-        «Влияние повседневных привычек на здоровье человека».
-        В проекте рассматриваются основные привычки, связанные с образом
-        жизни, а также проводится опрос для изучения повседневных
-        привычек школьников.
-      </p>
-
-      <div class="research-placeholder">
-
-        <span aria-hidden="true">📊</span>
-
-        <div>
-          <strong>Результаты исследования</strong>
-
-          <p>
-            Здесь появятся диаграммы и выводы по итогам опроса.
-          </p>
+        <div class="final-actions">
+          <a href="tracker.html" class="button button-light">
+            Начать отслеживать привычки →
+          </a>
         </div>
 
-        <span class="coming-soon">СКОРО</span>
-
       </div>
-
     </section>
 
   </main>
 
+
+  <!-- ПОДВАЛ -->
+
   <footer class="footer">
+    <div class="container footer-inner">
 
-    <a class="logo" href="#home">
-      <span class="logo-icon">✳</span>
-      Здоровые привычки
-    </a>
+      <a href="index.html" class="logo">
+        <span class="logo-icon">✳</span>
+        <span>Здоровые привычки</span>
+      </a>
 
-    <span>
-      Образовательный проект по биологии ·
-      <span data-current-year></span>
-    </span>
+      <div class="footer-description">
+        Учебный проект о влиянии повседневных привычек на здоровье человека.
+      </div>
 
-    <a href="#home">Наверх ↑</a>
+      <div class="footer-bottom">
+        <span>© <span data-current-year>2026</span> Здоровые привычки</span>
+        <a href="#about">Наверх ↑</a>
+      </div>
 
+    </div>
   </footer>
 
 </body>
