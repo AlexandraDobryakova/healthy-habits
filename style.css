@@ -1283,3 +1283,51 @@ a:focus-visible {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Единая шапка на всех страницах */
+header.header {
+  width: 90%;
+  max-width: 1200px;
+  min-height: 88px;
+  margin: 0 auto;
+  padding: 12px 0;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  position: relative;
+}
+
+header.header .logo {
+  display: inline-flex;
+  align-items: center;
+  flex-direction: row;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+header.header .header-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  margin-left: auto;
+}
+
+@media (max-width: 650px) {
+  header.header {
+    min-height: 75px;
+  }
+
+  header.header .header-button {
+    display: inline-flex;
+    padding: 9px 12px;
+    font-size: 11px;
+  }
+
+  header.header .logo {
+    font-size: 14px;
+  }
+}
