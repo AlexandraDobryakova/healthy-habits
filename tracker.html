@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Трекер полезных привычек — отмечай свои ежедневные достижения.">
+  <meta name="theme-color" content="#fafbf8">
+
+  <title>Трекер привычек — Здоровые привычки</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="tracker.css">
+
+  <script src="tracker.js" defer></script>
+</head>
+
+<body>
+
+  <header class="header">
+    <a class="logo" href="index.html">
+      <span class="logo-icon">✳</span>
+      <span>Здоровые привычки</span>
+    </a>
+
+    <a class="header-button" href="index.html">← На главную</a>
+  </header>
+
+  <main class="tracker-page">
+
+    <section class="tracker-intro">
+      <div class="eyebrow">
+        <span class="status-dot"></span>
+        ТВОЙ ЛИЧНЫЙ ПРОГРЕСС
+      </div>
+
+      <h1>
+        Маленькие шаги —<br>
+        <span>большие изменения.</span>
+      </h1>
+
+      <p>
+        Отмечай полезные действия каждый день.
+        Постепенно забота о себе станет естественной частью твоей жизни.
+      </p>
+    </section>
+
+    <section class="tracker-dashboard">
+
+      <div class="tracker-date">
+        <div>
+          <span class="section-label">СЕГОДНЯ</span>
+          <h2 id="current-date">Загрузка даты...</h2>
+        </div>
+
+        <div class="date-icon">📅</div>
+      </div>
+
+      <div class="tracker-summary">
+
+        <div class="summary-card">
+          <span>Выполнено</span>
+          <strong id="completed-count">0 / 6</strong>
+        </div>
+
+        <div class="summary-card">
+          <span>Прогресс</span>
+          <strong id="progress-value">0%</strong>
+        </div>
+
+        <div class="summary-card">
+          <span>Серия дней</span>
+          <strong id="streak-value">0 🔥</strong>
+        </div>
+
+      </div>
+
+      <div class="tracker-progress">
+        <div class="progress-label">
+          <strong>Твой сегодняшний прогресс</strong>
+          <span id="progress-label">0 из 6 привычек</span>
+        </div>
+
+        <div class="progress-track">
+          <div class="progress-fill" id="tracker-progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="habits-heading">
+        <div>
+          <div class="section-label">МОИ ПРИВЫЧКИ</div>
+          <h2>Что удалось сегодня?</h2>
+        </div>
+
+        <span class="habits-counter" id="habits-counter">0 выполнено</span>
+      </div>
+
+      <div class="tracker-list" id="tracker-list">
+
+        <label class="tracker-habit">
+          <input type="checkbox" data-habit="water">
+          <span class="tracker-habit-icon">💧</span>
+          <span class="tracker-habit-text">
+            <strong>Не забывала пить воду</strong>
+            <small>Поддерживала водный баланс</small>
+          </span>
+          <span class="custom-check"></span>
+        </label>
+
+        <label class="tracker-habit">
+          <input type="checkbox" data-habit="nutrition">
+          <span class="tracker-habit-icon">🥗</span>
+          <span class="tracker-habit-text">
+            <strong>Питалась разнообразно</strong>
+            <small>Добавляла полезные продукты в рацион</small>
+          </span>
+          <span class="custom-check"></span>
+        </label>
+
+        <label class="tracker-habit">
+          <input type="checkbox" data-habit="activity">
+          <span class="tracker-habit-icon">🏃</span>
+          <span class="tracker-habit-text">
+            <strong>Была физически активной</strong>
+            <small>Гуляла, занималась спортом или двигалась</small>
+          </span>
+          <span class="custom-check"></span>
+        </label>
+
+        <label class="tracker-habit">
+          <input type="checkbox" data-habit="sleep">
+          <span class="tracker-habit-icon">🌙</span>
+          <span class="tracker-habit-text">
+            <strong>Уделила внимание сну</strong>
+            <small>Соблюдала режим отдыха</small>
+          </span>
+          <span class="custom-check"></span>
+        </label>
+
+        <label class="tracker-habit">
+          <input type="checkbox" data-habit="screens">
+          <span class="tracker-habit-icon">📱</span>
+          <span class="tracker-habit-text">
+            <strong>Ограничила экранное время перед сном</strong>
+            <small>Дала себе отдохнуть от гаджетов</small>
+          </span>
+          <span class="custom-check"></span>
+        </label>
+
+        <label class="tracker-habit">
+          <input type="checkbox" data-habit="routine">
+          <span class="tracker-habit-icon">✨</span>
+          <span class="tracker-habit-text">
+            <strong>Соблюдала режим дня</strong>
+            <small>Планировала время для учёбы и отдыха</small>
+          </span>
+          <span class="custom-check"></span>
+        </label>
+
+      </div>
+
+      <div class="tracker-message" id="tracker-message">
+        🌱 Начни с одного полезного действия!
+      </div>
+
+      <div class="tracker-actions">
+        <button type="button" class="reset-button" id="reset-button">
+          Сбросить отметки
+        </button>
+      </div>
+
+    </section>
+
+    <section class="tracker-tip">
+      <span>💡</span>
+      <div>
+        <strong>Помни!</strong>
+        <p>
+          Необязательно выполнять всё идеально.
+          Важнее постепенно формировать привычки и замечать собственный прогресс.
+        </p>
+      </div>
+    </section>
+
+    <div class="tracker-footer">
+      <a href="index.html">✳ Здоровые привычки</a>
+      <span>Твои достижения сохраняются в этом браузере.</span>
+    </div>
+
+  </main>
+
+</body>
+</html>
