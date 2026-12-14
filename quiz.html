@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Интерактивный тест о повседневных привычках и здоровом образе жизни.">
+  <meta name="theme-color" content="#fafbf8">
+
+  <title>Тест полезных привычек — Здоровые привычки</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="quiz.css">
+
+  <script src="quiz.js" defer></script>
+</head>
+
+<body>
+
+  <header class="header">
+    <a class="logo" href="index.html">
+      <span class="logo-icon">✳</span>
+      <span>Здоровые привычки</span>
+    </a>
+
+    <a class="header-button" href="index.html">
+      ← На главную
+    </a>
+  </header>
+
+  <main class="quiz-page">
+
+    <section class="quiz-intro">
+      <div class="eyebrow">
+        <span class="status-dot"></span>
+        ИНТЕРАКТИВНЫЙ ТЕСТ
+      </div>
+
+      <h1>
+        Насколько твои привычки<br>
+        <span>полезны?</span>
+      </h1>
+
+      <p>
+        Ответь на 10 простых вопросов о своём образе жизни.
+        В конце ты получишь результат и рекомендации,
+        которые помогут обратить внимание на свои привычки.
+      </p>
+
+      <div class="quiz-meta">
+        <span>✦ 10 вопросов</span>
+        <span>◷ 3–5 минут</span>
+        <span>♡ Без регистрации</span>
+      </div>
+    </section>
+
+    <section class="quiz-container">
+
+      <div class="quiz-progress-info">
+        <span id="question-counter">Вопрос 1 из 10</span>
+        <span id="progress-percent">10%</span>
+      </div>
+
+      <div class="progress-track">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+
+      <div id="quiz-content">
+
+        <div class="question-category" id="question-category">
+          СОН И ОТДЫХ
+        </div>
+
+        <h2 class="question-title" id="question-title">
+          Сколько часов ты обычно спишь?
+        </h2>
+
+        <p class="question-description" id="question-description">
+          Выбери вариант, который лучше всего описывает твой обычный режим.
+        </p>
+
+        <div class="answers-list" id="answers-list"></div>
+
+        <div class="quiz-controls">
+          <button class="back-button" id="back-button" type="button" disabled>
+            ← Назад
+          </button>
+
+          <button class="next-button" id="next-button" type="button" disabled>
+            Далее →
+          </button>
+        </div>
+
+      </div>
+
+      <div class="quiz-result" id="quiz-result" hidden>
+
+        <div class="result-icon" id="result-icon">🌱</div>
+
+        <div class="result-label">ТВОЙ РЕЗУЛЬТАТ</div>
+
+        <div class="result-score" id="result-score">0%</div>
+
+        <h2 id="result-title">Отличное начало!</h2>
+
+        <p id="result-description"></p>
+
+        <div class="recommendations">
+          <h3>Твои рекомендации</h3>
+          <div id="recommendations-list"></div>
+        </div>
+
+        <button class="restart-button" id="restart-button" type="button">
+          Пройти тест заново ↻
+        </button>
+
+        <a href="index.html" class="result-home-link">
+          Вернуться на главную
+        </a>
+
+        <p class="result-disclaimer">
+          Результат теста носит ознакомительный характер,
+          не является медицинской оценкой или диагнозом.
+        </p>
+
+      </div>
+
+    </section>
+
+    <div class="quiz-footer">
+      <span>✳ Здоровые привычки</span>
+      <span>Образовательный проект по биологии</span>
+    </div>
+
+  </main>
+
+</body>
+</html>
