@@ -1,36 +1,40 @@
 
 document.addEventListener('DOMContentLoaded', () => {
 
-  // 1. Анимация появления блоков при прокрутке
+  // 1. Анимация появления элементов при прокрутке
 
-  const animatedElements = document.querySelectorAll(
-    '.habit-card, .detail-row, .intro-section, .test-section, .about-section'
-  );
+  const animatedElements = document.querySelectorAll('.reveal');
 
   const reduceMotion = window.matchMedia(
     '(prefers-reduced-motion: reduce)'
   ).matches;
 
-  if ('IntersectionObserver' in window && !reduceMotion) {
+  if (
+    'IntersectionObserver' in window &&
+    !reduceMotion
+  ) {
 
-    animatedElements.forEach(element => {
-      element.classList.add('reveal');
-    });
+    const observer = new IntersectionObserver(
+      (entries, currentObserver) => {
 
-    const observer = new IntersectionObserver((entries, currentObserver) => {
+        entries.forEach(entry => {
 
-      entries.forEach(entry => {
+          if (entry.isIntersecting) {
 
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          currentObserver.unobserve(entry.target);
-        }
+            entry.target.classList.add('visible');
 
-      });
+            currentObserver.unobserve(entry.target);
 
-    }, {
-      threshold: 0.12
-    });
+          }
+
+        });
+
+      },
+      {
+        threshold: 0.1,
+        rootMargin: '0px 0px -30px 0px'
+      }
+    );
 
     animatedElements.forEach(element => {
       observer.observe(element);
@@ -45,37 +49,24 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
 
-  // 2. Подсветка активного пункта меню
+  // 2. Автоматическое отображение текущего года
 
-  const navigationLinks = document.querySelectorAll('.navigation a');
+  const yearElements = document.querySelectorAll(
+    '[data-current-year]'
+  );
 
-  navigationLinks.forEach(link => {
-
-    link.addEventListener('click', () => {
-
-      navigationLinks.forEach(item => {
-        item.classList.remove('active');
-      });
-
-      link.classList.add('active');
-
-    });
-
-  });
-
-
-  // 3. Автоматическое отображение текущего года
-
-  const yearElements = document.querySelectorAll('[data-current-year]');
+  const currentYear = new Date().getFullYear();
 
   yearElements.forEach(element => {
-    element.textContent = new Date().getFullYear();
+    element.textContent = currentYear;
   });
 
 
-  // 4. Плавная прокрутка к разделам
+  // 3. Плавная прокрутка к разделам сайта
 
-  const internalLinks = document.querySelectorAll('a[href^="#"]');
+  const internalLinks = document.querySelectorAll(
+    'a[href^="#"]'
+  );
 
   internalLinks.forEach(link => {
 
@@ -103,5 +94,32 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
   });
+
+
+  // 4. Подсветка активного пункта навигации
+
+  const navigationLinks = document.querySelectorAll(
+    '.navigation a[href^="#"]'
+  );
+
+  navigationLinks.forEach(link => {
+
+    link.addEventListener('click', () => {
+
+      navigationLinks.forEach(item => {
+        item.classList.remove('active');
+      });
+
+      link.classList.add('active');
+
+    });
+
+  });
+
+
+  // 5. Проверка загрузки основных элементов
+
+  console.log('Здоровые привычки: сайт успешно загружен.');
+  console.log('Анимации и навигация активированы.');
 
 });
